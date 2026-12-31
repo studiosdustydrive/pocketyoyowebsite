@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Yoyo</title>
+<meta name="description" content="Learn real yoyo tricks on your phone, step by step.">
+<meta property="og:title" content="Pocket Yoyo">
+<meta property="og:description" content="Learn real yoyo tricks on your phone, step by step.">
+<meta property="og:image" content="img/share.jpg">
+<meta name="theme-color" content="#18203c">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div>
+<h1>Pocket <span>Yoyo</span></h1>
+<p>Learn real yoyo tricks on your phone, one step at a time.</p>
+<!-- When the game is out, change this line to:
+<a class="soon" href="https://play.google.com/store/apps/details?id=com.dustydrivestudio.pocketyoyo">Get it on Google Play</a> -->
+<span class="soon">Coming to Google Play</span>
+</div>
+<img src="img/hand.webp" width="900" height="900" alt="A hand holding a red yoyo">
+</div></header>
+
+<main class="wrap"><div class="play">
+<div class="string" aria-hidden="true"><i></i><svg viewBox="0 0 60 60"><g stroke="#12172a" stroke-width="4" stroke-linejoin="round" fill="#ef5350"><path d="M27 22 L10 8 Q3 30 10 52 L27 38Z"/><path d="M33 22 L50 8 Q57 30 50 52 L33 38Z"/></g><path d="M25 30H35" stroke="#fff" stroke-width="6"/></svg></div>
+
+<section>
+<h2>Learn it, then land it</h2>
+<p>Every trick starts as a calm lesson with no time limit. Then you throw it for real, and finish before the spin runs out.</p>
+<div class="shots">
+<figure><img src="img/cradle.webp" width="619" height="1100" loading="lazy" alt="Rock the Baby: the yoyo swings through a triangle of string"><figcaption>Rock the Baby, the first trick</figcaption></figure>
+<figure><img src="img/brain_twister.webp" width="619" height="1100" loading="lazy" alt="Brain Twister: the yoyo flips round both hands"><figcaption>Draw circles to flip a Brain Twister</figcaption></figure>
+<figure><img src="img/ufo.webp" width="619" height="1100" loading="lazy" alt="UFO: the yoyo spins flat under a whirling string"><figcaption>The UFO spins flat</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>See where the string goes</h2>
+<p>The mounts are the real ones, string by string. Turn the camera to look at how it lies round your fingers.</p>
+<div class="wide">
+<figure><img src="img/buddha.webp" width="1200" height="675" loading="lazy" alt="Buddha’s Revenge: the yoyo passes over both fingers"><figcaption>Buddha’s Revenge, over both fingers</figcaption></figure>
+<figure><img src="img/flop.webp" width="1200" height="675" loading="lazy" alt="Gyroscopic Flop: two fists hold the strings and the yoyo turns over between them"><figcaption>The Gyroscopic Flop turns over while it spins</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>26 tricks to learn</h2>
+<div class="tricks">
+<div><h3>Frontstyle</h3><p>Phone upright.</p><ul><li>Rock the Baby</li><li>Elevator</li><li>Brain Twister</li><li>UFO</li><li>Split Bottom Mount</li><li>Atomic Bomb</li><li>Mach 5</li><li>Boomerang</li><li>The Bind</li><li>Pop N Fresh</li></ul></div>
+<div><h3>Sidestyle</h3><p>Phone on its side.</p><ul><li>Breakaway</li><li>Trapeze</li><li>Pinwheel</li><li>Trapeze and His Brother</li><li>1.5 Mount</li><li>Double or Nothing</li><li>Houdini Mount</li><li>Kamikaze Mount</li><li>Wrist Mount</li><li>Eli Hops</li><li>Side Bind</li><li>Chopsticks</li><li>The Matrix</li><li>Buddha’s Revenge</li><li>The Green Triangle</li><li>Gyroscopic Flop</li></ul></div>
+</div>
+</section>
+
+<section class="end">
+<div class="kinds">
+<div>
+<h2>Pick your yoyo</h2>
+<p>Tricks earn coins, and coins buy yoyos. No real money is involved.</p>
+<dl>
+<dt class="r">Responsive</dt><dd>A tug brings it back to your hand. String in the gap slows it down fast.</dd>
+<dt class="u">Unresponsive</dt><dd>Spins much longer, and only comes back with a bind. The hardest tricks need one.</dd>
+</dl>
+<p>It works offline, with no ads and no account.</p>
+</div>
+<img src="img/brain_twister_shop.webp" width="619" height="1100" loading="lazy" alt="The yoyo shop, with yoyos bought for coins">
+</div>
+</section>
+</div></main>
+<footer><div class="wrap">
+<img src="img/studio.svg" alt="Dusty Drive Studio">
+<a href="privacy.html">Privacy policy</a>
+<a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a>
+</div></footer>
+<script>
+// The yoyo goes down its string as you scroll.
+const s=document.querySelector('.string');
+const go=()=>{const b=s.getBoundingClientRect();s.style.setProperty('--down',Math.min(.985,Math.max(.03,(innerHeight*.62-b.top)/b.height)))};
+addEventListener('scroll',go,{passive:true});addEventListener('resize',go);addEventListener('load',go);go();
+</script>
+</body>
+</html>
